@@ -1,0 +1,61 @@
+body {
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    background: radial-gradient(circle, rgba(227, 242, 253, 1) 0%, rgba(187, 222, 251, 1) 14%, rgba(144, 202, 249, 1) 26%, rgba(100, 181, 246, 1) 38%, rgba(66, 165, 245, 1) 50%, rgba(33, 150, 243, 1) 66%, rgba(30, 136, 229, 1) 75%, rgba(25, 118, 210, 1) 89%, rgba(21, 101, 192, 1) 98%);
+
+}
+
+.avatar {
+    width: 200px;
+    border-radius: 15px;
+}
+
+
+.card {
+    width: 400px;    
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    color: #2b2839;
+    box-shadow: 15px 15px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.glass {
+  position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(2px) saturate(180%);
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
+              inset 0 4px 20px rgba(255, 255, 255, 0.3);
+}
+
+.glass::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2rem;
+  backdrop-filter: blur(1px);
+  box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
+                inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
+  opacity: 0.6;
+  z-index: -1;
+  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
+}
+
+
+
+
